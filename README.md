@@ -1,5 +1,7 @@
 # civil-miniapp
 ```markdown
+<div dir="rtl" align="right">
+
 # 🏗️ منابع عمران فسا — Civil Fasa MiniApp
 
 مینی‌اپ تلگرام برای دانشجویان **مهندسی عمران دانشگاه فسا**؛ دسترسی سریع به منابع درسی، سامانه‌های دانشگاه، نرم‌افزارها، چارت دروس و دفتر تلفن.
@@ -18,7 +20,7 @@ HTML · CSS · Vanilla JS · Telegram Web App SDK · Cloudflare Pages
 
 ## 📁 ساختار
 
-```
+```text
 ├── index.html
 ├── chart.html
 ├── phoneBook.html
@@ -35,4 +37,6 @@ HTML · CSS · Vanilla JS · Telegram Web App SDK · Cloudflare Pages
 ## 📄 لایسنس
 
 MIT
+
+</div>
 ```
