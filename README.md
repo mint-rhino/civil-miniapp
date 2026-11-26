@@ -1,5 +1,4 @@
 # civil-miniapp
-```markdown
 <div dir="rtl" align="right">
 
 # 🏗️ منابع عمران فسا — Civil Fasa MiniApp
@@ -20,7 +19,7 @@ HTML · CSS · Vanilla JS · Telegram Web App SDK · Cloudflare Pages
 
 ## 📁 ساختار
 
-```text
+<pre dir="ltr" align="left">
 ├── index.html
 ├── chart.html
 ├── phoneBook.html
@@ -28,7 +27,7 @@ HTML · CSS · Vanilla JS · Telegram Web App SDK · Cloudflare Pages
 ├── style.css
 ├── script.js
 └── wrangler.toml
-```
+</pre>
 
 ## 🧑‍💻 توسعه‌دهنده
 
@@ -39,4 +38,3 @@ HTML · CSS · Vanilla JS · Telegram Web App SDK · Cloudflare Pages
 MIT
 
 </div>
-```
