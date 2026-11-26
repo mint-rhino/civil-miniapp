@@ -17,18 +17,6 @@
 
 HTML · CSS · Vanilla JS · Telegram Web App SDK · Cloudflare Pages
 
-## 📁 ساختار
-
-<pre dir="ltr" align="left">
-├── index.html
-├── chart.html
-├── phoneBook.html
-├── software.html
-├── style.css
-├── script.js
-└── wrangler.toml
-</pre>
-
 ## 🧑‍💻 توسعه‌دهنده
 
 **کوشا آریاپور**
